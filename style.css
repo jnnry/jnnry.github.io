@@ -141,16 +141,20 @@ footer {
   .projects { grid-template-columns: 1fr; }
 }
 
+
 .project-gallery {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 12px;
-    margin-bottom: 15px;
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 10px;
+    width: 100%;
 }
 
 .project-gallery img {
+    display: block;
     width: 100%;
-    aspect-ratio: 16 / 9;
+    height: 150px;
     object-fit: cover;
     border-radius: 8px;
+    min-width: 0;
 }
+
