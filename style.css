@@ -110,14 +110,7 @@ a { color: var(--accent); }
   border: 1px solid var(--border);
   border-radius: 14px;
 }
-.project-image {
-  display: block;
-  width: 100%;
-  height: auto;
-  aspect-ratio: auto;
-  object-fit: contain;
-  background: var(--panel-light);
-}
+
 .project-info { padding: 20px; }
 .project-info h3 { margin: 4px 0 8px; }
 .project-info p { color: var(--muted); }
@@ -144,6 +137,7 @@ footer {
 
 
 
+/* Project screenshots */
 .project-gallery {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -151,12 +145,14 @@ footer {
     width: 100%;
 }
 
-.project-gallery img {
+.project-gallery img,
+.project-gallery .project-image {
     display: block;
-    width: 100%;
-    height: auto;
-    aspect-ratio: auto;
-    object-fit: contain;
-    border-radius: 8px;
+    width: 100% !important;
+    height: auto !important;
+    max-height: none !important;
+    aspect-ratio: auto !important;
+    object-fit: contain !important;
     background: var(--panel-light);
+    border-radius: 8px;
 }
