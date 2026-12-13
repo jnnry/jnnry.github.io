@@ -113,8 +113,9 @@ a { color: var(--accent); }
 .project-image {
   display: block;
   width: 100%;
-  aspect-ratio: 16 / 9;
-  object-fit: cover;
+  height: auto;
+  aspect-ratio: auto;
+  object-fit: contain;
   background: var(--panel-light);
 }
 .project-info { padding: 20px; }
@@ -151,11 +152,11 @@ footer {
 }
 
 .project-gallery img {
+    display: block;
     width: 100%;
     height: auto;
+    aspect-ratio: auto;
     object-fit: contain;
-    display: block;
     border-radius: 8px;
+    background: var(--panel-light);
 }
-
-
